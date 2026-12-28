@@ -27,7 +27,7 @@ foreach ($targetDir in $Targets) {
         if (Test-Path $dest) {
             $item = Get-Item $dest -Force
             if ($item.LinkType) {
-                Remove-Item -Path $dest -Force
+                [System.IO.Directory]::Delete($dest)
             } else {
                 Remove-Item -Path $dest -Recurse -Force
             }

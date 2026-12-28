@@ -6,6 +6,7 @@ Reusable agent skills for **Antigravity**, **Codex**, **Claude Code**, and **T3 
 
 | Skill | Description | Entrypoint |
 |---|---|---|
+| **`direct`** | Universal brain-dump & multi-topic feedback triage before execution: pauses premature agent fleets and mismatched optimization loops, sorts every item into `P0` fixes / human taste calls / one deeper vertical slice / parked backlog, quietly reframes rough symptoms into concrete mechanisms, and closes with clear next-move suggestions. | [`skills/direct/SKILL.md`](skills/direct/SKILL.md) |
 | **`optimize-codebase`** | Battle-tested, measurement-first 10-step codebase & workflow speed playbook (full repo overhaul or targeted single-step runs: history retention, compute/tool-call wins, `10WH` hunt, history-to-evals, slop audit, cost/wait Challenger loop, PR/issue triage, test purge, 4× faster CI). | [`skills/optimize-codebase/SKILL.md`](skills/optimize-codebase/SKILL.md) |
 
 ## Install
