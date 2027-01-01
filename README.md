@@ -7,6 +7,7 @@ Curated, reusable agent skills for **Antigravity**, **Codex**, **Claude Code**, 
 ### Core Orchestration & Optimization
 | Skill | Description | Source | Entrypoint |
 |---|---|---|---|
+| **`anti-daniel`** | Spots where a guess turns into an order, keeps firm requirements and returns one draft in your own voice. | `graphanov/gstack` | [`skills/anti-daniel/SKILL.md`](skills/anti-daniel/SKILL.md) |
 | **`direct`** | Universal brain-dump & multi-topic feedback triage before execution: pauses premature agent fleets and mismatched optimization loops, sorts every item into `P0` fixes / human taste calls / one deeper vertical slice / parked backlog, quietly reframes rough symptoms into concrete mechanisms, and closes with clear next-move suggestions. | `graphanov/gstack` | [`skills/direct/SKILL.md`](skills/direct/SKILL.md) |
 | **`optimize-codebase`** | Battle-tested, measurement-first 10-step codebase & workflow speed playbook (full repo overhaul or targeted single-step runs: history retention, compute/tool-call wins, `10WH` hunt, history-to-evals, slop audit, cost/wait Challenger loop, PR/issue triage, test purge, 4× faster CI). | `graphanov/gstack` (inspired by `@theo`) | [`skills/optimize-codebase/SKILL.md`](skills/optimize-codebase/SKILL.md) |
 
@@ -21,9 +22,19 @@ Curated, reusable agent skills for **Antigravity**, **Codex**, **Claude Code**, 
 | **`correct`** | Turn recurring agent mistakes into architectural guarantees, types, lints, or behavioral tests (and prove each check fails on a real past mistake). | [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (`@poteto`, MIT) | [`skills/correct/SKILL.md`](skills/correct/SKILL.md) |
 | **`no-prose`** | Audit agent-facing prose, replace enforceable rules with code/types/lints/tests, and prune remaining prose via blinded ablation. | [`pstack`](https://github.com/cursor/plugins/tree/main/pstack) by Lauren Tan (`@poteto`, MIT) | [`skills/no-prose/SKILL.md`](skills/no-prose/SKILL.md) |
 
+## Anti-Daniel
+
+Put `$anti-daniel` before your rough feedback.
+
+> `$anti-daniel` I hear the lock click before the key turns. Maybe we need a new audio engine? Keep the current sound. I want to discuss it first.
+
+You get a short note, one copyable prompt and a question. Approval confirms the wording only. Ask separately when you want to proceed. Use `direct` if you want to sort several requests into a plan.
+
 ## Install
 
 Install symlinks (macOS/Linux) or NTFS directory junctions (Windows, no admin required) into `~/.gemini/config/skills`, `~/.agents/skills`, `~/.codex/skills`, and `~/.claude/skills` so every coding agent shares one canonical checkout and updates via `git pull`.
+
+The installers replace existing entries with matching skill names. Back up any independent copies you want to keep before running an installer.
 
 ### macOS / Linux
 
